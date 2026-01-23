@@ -1,7 +1,7 @@
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 import urllib.parse
 import datetime
-
+print("on-line")
 class AuraHandler(SimpleHTTPRequestHandler):
     def do_GET(self):
         # Captura os dados da URL
